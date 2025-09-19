@@ -1,0 +1,24 @@
+<app-navbar></app-navbar>
+
+<div class="page">
+  <h2>Checkout</h2>
+
+  <div *ngIf="paid" class="alert">
+    ¡Pago simulado exitoso! Se descargó el XML de tu compra.
+  </div>
+
+  <div *ngIf="!items.length && !paid">No hay artículos en el carrito.</div>
+
+  <div *ngIf="items.length">
+    <ul class="list">
+      <li *ngFor="let i of items">
+        <span>{{ i.product.name }} × {{ i.quantity }}</span>
+        <span>${{ (i.product.price * i.quantity) | number:'1.2-2' }}</span>
+      </li>
+    </ul>
+    <div class="total">
+      Total: <strong>${{ total() | number:'1.2-2' }}</strong>
+    </div>
+    <button (click)="pay()">Pagar y descargar XML</button>
+  </div>
+</div>

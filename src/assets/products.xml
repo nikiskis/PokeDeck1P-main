@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog>
+  <product id="p1">
+    <name>Scarlet Violet — Prismatic Evolutions Elite Trainer Box</name>
+    <description>ETB de la expansión Prismatic Evolutions. Incluye sobres, dados, fundas y accesorios de juego.</description>
+    <price>1159.00</price>
+    <image>assets/img/PrismaticEvolutionsETB.jpg</image>
+  </product>
+
+  <product id="p2">
+    <name>Scarlet Violet — Surging Sparks Elite Trainer Box</name>
+    <description>ETB de la expansión Surging Sparks con 9 sobres, dados y contadores oficiales.</description>
+    <price>1200.00</price>
+    <image>assets/img/SurgingSparksETB.jpg</image>
+  </product>
+
+  <product id="p3">
+    <name>Scarlet Violet — Black Bolt Elite Trainer Box</name>
+    <description>Caja Elite Trainer Box Black Bolt. Incluye accesorios premium y sobres para coleccionistas.</description>
+    <price>1220.00</price>
+    <image>assets/img/BlackBoltETB.jpg</image>
+  </product>
+
+  <product id="p4">
+    <name>Scarlet Violet — White Flare Elite Trainer Box</name>
+    <description>ETB de la expansión White Flare con fundas, manual y 9 sobres de juego.</description>
+    <price>1200.00</price>
+    <image>assets/img/WhiteFlareETB.jpg</image>
+  </product>
+</catalog>
